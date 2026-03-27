@@ -1,9 +1,12 @@
 import logo from '../../assets/logo.png';
 
 const Header = () => {
-    function scrollToSection(_arg0: string): void {
-        throw new Error('Function not implemented.');
-    }
+    const scrollToSection = (id: string) => {
+        const el = document.getElementById(id);
+        if (el) {
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+    };
 
     return (
         <header className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md border-b border-[#D4AF37]/25 bg-black">
