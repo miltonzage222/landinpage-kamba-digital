@@ -4,7 +4,7 @@ import logo from "../assets/logo.png";
 
 const Hero = () => {
     const scrollToServices = () => {
-        document.getElementById('services')?.scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('servicos')?.scrollIntoView({ behavior: 'smooth' });
     };
 
     const cardRef = useRef<HTMLDivElement>(null);

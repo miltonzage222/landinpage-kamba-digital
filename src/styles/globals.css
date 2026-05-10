@@ -5,5 +5,11 @@ body,
 #root {
     background: #000;
     margin: 0;
-    min-height: 100%;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+
+html {
+    scroll-behavior: smooth;
 }
